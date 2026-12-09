@@ -1,0 +1,83 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Django local files
+*.log
+logs/
+local_settings.py
+config/local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# FACTWISE generated JSON persistence data
+db/*
+!db/.gitkeep
+
+# Temporary storage files
+.tmp_*
+*.tmp
+tmp/
+temp/
+
+# FACTWISE generated board exports
+out/*
+!out/.gitkeep
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+nosetests.xml
+coverage/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Python build and distribution artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# Python installer and package manager files
+pip-log.txt
+pip-delete-this-directory.txt
